@@ -15,7 +15,7 @@ A RabbitMQ maintenance server for Cline, providing RabbitMQ management tools thr
 
 ```bash
 # Clone the project
-git clone https://github.com/your-repo/rabbitmq-mcp-server.git
+git clone https://github.com/sansong089/rabbitmq-mcp-server
 cd rabbitmq-mcp-server
 
 # Install dependencies
